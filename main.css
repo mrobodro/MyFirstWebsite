@@ -1,0 +1,171 @@
+
+<style>
+
+/* Menu index*/
+  .product{
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    background-color: #343a40; 
+    justify-content: space-between;
+  }
+
+.card-body{
+background-color: aliceblue; 
+align-items: center;
+margin-bottom: 20px;
+}
+
+.containerx{
+  max-width: 1200px;
+  margin: 20px auto;
+margin: bottom 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+
+
+  .product img{
+    transition: transform 0.3s ease;
+  }
+
+  .product:hover img{
+    transform: scale(1.03); 
+  }
+
+  /* End Menu Index*/
+
+  /* How It Works */
+#how-it-works {
+
+height: 220px;
+width: auto;
+margin-top: 50px;
+    text-align: center; 
+  
+    cursor: pointer;
+    background-color: rgb(240, 236, 236);
+
+}
+
+.box {
+    background: rgb(254, 253, 253);
+    box-shadow: rgba(83, 83, 92, 0.2) 0px 7px 29px 0px;
+    padding: 10px 13px;
+    margin: 10px 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s ease;
+   
+}
+
+.box:hover {
+    transform: rotate(10deg);
+}
+/* End How It Works */
+
+/* Footer */
+*{
+
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+footer{
+
+  background-color: #111;
+  
+}
+
+.footerContainer{
+
+  width: 100%;
+  padding: 70px, 30px, 20px;
+
+}
+
+.socialicons{
+
+display: flex;
+justify-content: center;
+
+}
+
+.socialicons a{
+
+  text-decoration: none;
+  padding: 10px;
+  background-color: white;
+  margin: 10px;
+  border-radius: 50px;  
+  }
+  .socialicons a i{
+
+    font-size: 2em;
+    color:black;
+    opacity: 0.9;
+    }
+
+.socialicons a:hover{
+
+  background-color: #b60764;
+  transition: 0.5s;
+
+
+}
+.socialicons a:hover i{
+
+ color: white;
+  transition: 0.5s;
+}
+
+.footerNav{
+
+margin: 25px, 0;
+
+}
+
+.footerNav ul{
+
+  display: flex;
+  justify-content: center;
+
+}
+
+.footerNav ul li a{
+
+color: white;
+margin: 20px;
+text-decoration: none;
+font-size: 1em;
+opacity: 0.7;
+transition: 0.5s;
+}
+
+.footerNav ul li a:hover{
+
+  opacity: 1;
+
+}
+
+
+.footerBottom{
+
+background-color:black;
+padding: 8px;
+text-align: center;
+
+}
+
+.footerBottom p{
+
+  color: white;
+
+}
+
+
+
+
+</style>

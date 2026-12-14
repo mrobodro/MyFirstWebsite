@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = 'stylesheet' type = 'text/css' media = 'screen'>
+    <script src = 'main.js'></script>
+    <link href="bootstrap/css/bootstrap.min.css" rel = "stylesheet" href = 'main.css'>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</head>
+
+    <style>
+       
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f9;
+    color: #444;
+    padding: 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+header {
+    background: #3b0601;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    font-size: 2rem;
+}
+
+.content{
+    padding: 30px;
+}
+
+h2{
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.menu{
+    margin-bottom: 30px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #f9f9f9;
+    transition: transform 0.2s;
+}
+
+.menu-item:hover {
+    transform: scale(1.02);
+    background: #f0f0f0;
+}
+
+.menu-item span {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.menu-item input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button{
+    background: #3b0601;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    
+}
+
+button:hover{
+    background: #ff5b4d;
+}
+
+
+
+    </style>
+</head>
+<body>
+
+    <!--nav-->
+ 
+    <nav id="nav" class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+        <div class="container-fluid d-flex justify-content-evenly">
+          
+          <div class="LOGO"> 
+            <img src="img/name.png" height="35px">
+          </div>
+          <div class="d-flex">
+            <a class="navbar-brand" href="index..html">
+              <button class="btn btn-sm btn-outline-danger" type="button">HOME</button>
+            </a>
+            <a class="navbar-brand" href="about..html">   
+              <button class="btn btn-sm btn-outline-danger" type="button">ABOUT US</button>
+            </a>
+            
+            <a class="navbar-brand" href="TableReservation.html">   
+              <button class="btn btn-sm btn-outline-danger" type="button">TableReservation</button>
+            </a>
+            </div>
+        </div>
+      </nav>
+
+    <div class="container">
+        <header>
+            <h1>Food Order</h1>
+        </header>
+        <div class="content">
+            <h2>Our Menu</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <span>Kebab</span>
+                    <input type="number" min="1" placeholder="Qty">
+                </div>
+            </div>
+            <h2>Your Details</h2>
+            <form action="thankyou.html" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="payment">Payment Method</label>
+                    <select id="payment" name="payment" required>
+                        <option value="">Select Payment</option>
+                        <option value="cash">Cash on Delivery</option>
+                        <option value="card">Credit/Debit Card</option>
+                        <option value="Online payment">Online Payment</option>
+                    </select>
+                </div>
+                <button type="submit">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+    
+        
+</body>
